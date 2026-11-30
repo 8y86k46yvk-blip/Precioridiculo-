@@ -1,36 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-11-22-pr-cuidar-bisuteria",
-   "fecha": "2026-11-22",
-   "hora": "13:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-22-pr-cuidar-bisuteria.mp4",
-   "titulo": "El error que estropea tu bisutería barata",
-   "texto": "Antes de comprar, mira en la ficha de qué metal es y si resiste el agua. Si no lo dice, quítatela para ducharte o ir a la playa, y guárdala separada en una bolsita para que no se enrede ni se raye."
-  },
-  {
-   "id": "2026-11-22-pr-jarron-fruta",
-   "fecha": "2026-11-22",
-   "hora": "16:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-22-pr-jarron-fruta.mp4",
-   "titulo": "¿Cuánto crees que cuesta este jarrón?",
-   "texto": "Jarrón de cerámica con forma de naranja, limón o sandía para poner flores frescas en la mesa del salón o de la oficina.",
-   "numeros": [
-    254
-   ]
-  },
-  {
-   "id": "2026-11-22-pr-bolsa-zapatos",
-   "fecha": "2026-11-22",
-   "hora": "19:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-22-pr-bolsa-zapatos.mp4",
-   "titulo": "¿Zapatos y ropa juntos en la maleta?",
-   "texto": "Bolsa de viaje plegable y con cremallera para guardar los zapatos en la maleta y llevarlos separados de la ropa.",
-   "numeros": [
-    273
-   ]
-  },
-  {
    "id": "2026-11-23-pr-lista-black-friday",
    "fecha": "2026-11-23",
    "hora": "13:00",
@@ -240,6 +210,36 @@
    "texto": "Almohada en forma de U, rellena de algodón PP, para apoyar el cuello en los viajes en coche o en avión y en la siesta de la oficina.",
    "numeros": [
     450
+   ]
+  },
+  {
+   "id": "2026-11-30-pr-enlaces-mensaje",
+   "fecha": "2026-11-30",
+   "hora": "13:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-30-pr-enlaces-mensaje.mp4",
+   "titulo": "¿Tú abres las ofertas que te llegan por mensaje?",
+   "texto": "En estas fechas llegan muchos chollos falsos por SMS y por chat. Por muy bueno que parezca, no pinches el enlace: entra tú en la app oficial o en la web de la tienda y busca la oferta allí. Si no está, desconfía."
+  },
+  {
+   "id": "2026-11-30-pr-pegatinas-navidad",
+   "fecha": "2026-11-30",
+   "hora": "16:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-30-pr-pegatinas-navidad.mp4",
+   "titulo": "¿Pagarías más de 1 € por 50 pegatinas?",
+   "texto": "50 pegatinas con dibujos de Navidad para decorar tarjetas, libretas, el móvil o el portátil.",
+   "numeros": [
+    498
+   ]
+  },
+  {
+   "id": "2026-11-30-pr-figuritas-brillan",
+   "fecha": "2026-11-30",
+   "hora": "19:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-30-pr-figuritas-brillan.mp4",
+   "titulo": "¿A que no adivinas qué hacen de noche?",
+   "texto": "10 animalitos de resina en miniatura que brillan en la oscuridad, para decorar el escritorio o una estantería.",
+   "numeros": [
+    501
    ]
   }
  ]
