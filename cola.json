@@ -1,36 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-11-23-pr-lista-black-friday",
-   "fecha": "2026-11-23",
-   "hora": "13:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-23-pr-lista-black-friday.mp4",
-   "titulo": "Carrito lleno, y nada te hacía falta",
-   "texto": "Antes del Black Friday, haz una lista con lo que de verdad necesitas y ponte un tope de dinero. Si no estaba en tu lista, que esté rebajado no es motivo para comprarlo."
-  },
-  {
-   "id": "2026-11-23-pr-neceser-colgar",
-   "fecha": "2026-11-23",
-   "hora": "16:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-23-pr-neceser-colgar.mp4",
-   "titulo": "¿Sin sitio para el neceser en el baño?",
-   "texto": "Neceser de viaje de rejilla, de tres niveles, que se cuelga y pesa unos 40 g. Para el gimnasio, el camping o las vacaciones.",
-   "numeros": [
-    293
-   ]
-  },
-  {
-   "id": "2026-11-23-pr-blusa-gatitos",
-   "fecha": "2026-11-23",
-   "hora": "19:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-23-pr-blusa-gatitos.mp4",
-   "titulo": "¿Cuánto crees que cuesta esta blusa?",
-   "texto": "Blusa de mujer de manga larga, holgada y con botones, con un estampado de gatitos y pájaros. Para el día a día en otoño.",
-   "numeros": [
-    308
-   ]
-  },
-  {
    "id": "2026-11-24-pr-rebaja-de-verdad",
    "fecha": "2026-11-24",
    "hora": "13:00",
@@ -240,6 +210,36 @@
    "texto": "10 animalitos de resina en miniatura que brillan en la oscuridad, para decorar el escritorio o una estantería.",
    "numeros": [
     501
+   ]
+  },
+  {
+   "id": "2026-12-01-pr-juguetes-etiqueta",
+   "fecha": "2026-12-01",
+   "hora": "13:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-01-pr-juguetes-etiqueta.mp4",
+   "titulo": "¿Tú compras juguetes sin mirar la etiqueta?",
+   "texto": "Barato vale, pero tiene que ser seguro. Busca el marcado CE en el juguete o en la caja, y mira la edad recomendada y las advertencias, sobre todo si es para menores de tres años."
+  },
+  {
+   "id": "2026-12-01-pr-toallas-paraguas",
+   "fecha": "2026-12-01",
+   "hora": "16:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-01-pr-toallas-paraguas.mp4",
+   "titulo": "¿A que no adivinas qué son estos paraguas?",
+   "texto": "Son 2 toallas de mano con forma de paraguas cerrado, para colgar en la cocina o el baño. Absorbentes y muy curiosas.",
+   "numeros": [
+    512
+   ]
+  },
+  {
+   "id": "2026-12-01-pr-funda-pasaporte",
+   "fecha": "2026-12-01",
+   "hora": "19:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-01-pr-funda-pasaporte.mp4",
+   "titulo": "¿Pagarías dos euros por proteger tu pasaporte?",
+   "texto": "Funda de polipiel con bordado para proteger el pasaporte, con hueco para tarjetas. Para llevarlo todo junto en los viajes.",
+   "numeros": [
+    519
    ]
   }
  ]
