@@ -1,36 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-11-24-pr-rebaja-de-verdad",
-   "fecha": "2026-11-24",
-   "hora": "13:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-24-pr-rebaja-de-verdad.mp4",
-   "titulo": "¿Esa rebaja es de verdad o de cartón?",
-   "texto": "Antes de pagar, busca el mismo producto en otras tiendas y apps. Si en todas cuesta lo mismo, esa rebaja no es tan rebaja. Y compara siempre el precio final, con el envío incluido."
-  },
-  {
-   "id": "2026-11-24-pr-collar-cremallera",
-   "fecha": "2026-11-24",
-   "hora": "16:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-24-pr-collar-cremallera.mp4",
-   "titulo": "¿Cuánto crees que cuesta este collar?",
-   "texto": "Collar corto de acero de titanio con forma de cremallera que se puede abrir y cerrar. Para un look punk o urbano.",
-   "numeros": [
-    334
-   ]
-  },
-  {
-   "id": "2026-11-24-pr-toalla-microfibra",
-   "fecha": "2026-11-24",
-   "hora": "19:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-24-pr-toalla-microfibra.mp4",
-   "titulo": "Una toalla por menos de tres euros",
-   "texto": "Toalla de microfibra ligera, suave y de secado rápido. Para el gimnasio, la piscina, el yoga, la playa o el camping.",
-   "numeros": [
-    320
-   ]
-  },
-  {
    "id": "2026-11-25-pr-talla-centimetros",
    "fecha": "2026-11-25",
    "hora": "13:00",
@@ -240,6 +210,36 @@
    "texto": "Funda de polipiel con bordado para proteger el pasaporte, con hueco para tarjetas. Para llevarlo todo junto en los viajes.",
    "numeros": [
     519
+   ]
+  },
+  {
+   "id": "2026-12-02-pr-regalos-semanas",
+   "fecha": "2026-12-02",
+   "hora": "13:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-02-pr-regalos-semanas.mp4",
+   "titulo": "¿Tú también compras todos los regalos de golpe?",
+   "texto": "Haz la lista de Navidad ya y reparte las compras en varias semanas: un par de regalos cada semana y un tope para cada persona. Tu yo de enero te lo agradecerá."
+  },
+  {
+   "id": "2026-12-02-pr-anillo-flor",
+   "fecha": "2026-12-02",
+   "hora": "16:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-02-pr-anillo-flor.mp4",
+   "titulo": "¿Pagarías más de tres euros por este anillo?",
+   "texto": "Anillo abierto y ajustable con una flor grande de resina, de estilo bohemio. Hay seis colores para elegir.",
+   "numeros": [
+    550
+   ]
+  },
+  {
+   "id": "2026-12-02-pr-cojin-asiento",
+   "fecha": "2026-12-02",
+   "hora": "19:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-02-pr-cojin-asiento.mp4",
+   "titulo": "Si pasas horas en la silla, ¿conoces esto?",
+   "texto": "Cojín antideslizante de espuma con memoria de 3 cm de grosor, para la silla de la oficina o el asiento del coche.",
+   "numeros": [
+    545
    ]
   }
  ]
