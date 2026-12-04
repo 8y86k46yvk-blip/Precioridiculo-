@@ -1,36 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-11-26-pr-capturas-pedido",
-   "fecha": "2026-11-26",
-   "hora": "13:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-26-pr-capturas-pedido.mp4",
-   "titulo": "¿Haces captura antes de pagar?",
-   "texto": "Mañana es Black Friday: antes de pagar, guarda una captura del precio, la talla y la descripción del producto. Si te llega otra cosa o el precio no cuadra, tendrás la prueba a mano."
-  },
-  {
-   "id": "2026-11-26-pr-camiseta-mancuernas",
-   "fecha": "2026-11-26",
-   "hora": "16:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-26-pr-camiseta-mancuernas.mp4",
-   "titulo": "¿Cuánto crees que cuesta esta camiseta?",
-   "texto": "Camiseta transpirable con estampado 3D de mancuernas y pesas. Para el gimnasio o para ir cómodo.",
-   "numeros": [
-    363
-   ]
-  },
-  {
-   "id": "2026-11-26-pr-fundas-dedo-movil",
-   "fecha": "2026-11-26",
-   "hora": "19:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-26-pr-fundas-dedo-movil.mp4",
-   "titulo": "Poco más de un euro. En serio.",
-   "texto": "Fundas finas para los pulgares, antisudor y que no rayan la pantalla, pensadas para jugar con el móvil o la tablet.",
-   "numeros": [
-    385
-   ]
-  },
-  {
    "id": "2026-11-27-pr-gastos-envio",
    "fecha": "2026-11-27",
    "hora": "13:00",
@@ -240,6 +210,36 @@
    "texto": "Tres punteros capacitivos para tocar la pantalla del móvil o de la tablet con más precisión, para dibujar, escribir o jugar.",
    "numeros": [
     586
+   ]
+  },
+  {
+   "id": "2026-12-04-pr-amigo-invisible",
+   "fecha": "2026-12-04",
+   "hora": "13:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-04-pr-amigo-invisible.mp4",
+   "titulo": "¿Tú ya tienes el regalo del amigo invisible?",
+   "texto": "Con cinco euros se puede quedar bien: mejor algo útil o gracioso, como unos calcetines divertidos o una taza bonita, que algo grande y sin gracia. Mira las medidas y las fotos de los clientes, y pídelo con tiempo, que el envío tarda."
+  },
+  {
+   "id": "2026-12-04-pr-pendientes-cadena",
+   "fecha": "2026-12-04",
+   "hora": "16:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-04-pr-pendientes-cadena.mp4",
+   "titulo": "¿Pendientes de cadena por menos de tres euros?",
+   "texto": "Pendientes largos de aleación con cadena gruesa y aros entrelazados, de estilo punk y vintage.",
+   "numeros": [
+    616
+   ]
+  },
+  {
+   "id": "2026-12-04-pr-exprimidor-limon",
+   "fecha": "2026-12-04",
+   "hora": "19:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-04-pr-exprimidor-limon.mp4",
+   "titulo": "¿Aciertas? Exprimidor por menos de un euro: ¿timo o chollo?",
+   "texto": "Exprimidor de mano para limones y otros cítricos, pequeño y fácil de guardar en el cajón.",
+   "numeros": [
+    602
    ]
   }
  ]
