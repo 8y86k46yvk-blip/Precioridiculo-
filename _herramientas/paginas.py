@@ -9,6 +9,7 @@ Lee CONFIG, OFERTAS e ICONOS de index.html (con node) y escribe:
   ofertas/<tienda>/index.html               (aliexpress, joom y hacoo, las que tengan ofertas)
   11-11/index.html                          (especial 11.11 de AliExpress hasta el 18 nov 2026; después, aviso de fin)
   cupones/index.html                        (cupones de cupones.json, si hay alguno en vigor)
+  regalos-navidad/index.html                (regalos de Navidad y Reyes por presupuesto y sección, hasta el 6 ene 2027)
   assets/web/estilo.css                     (los estilos de index.html, para estas páginas)
   sitemap.xml y robots.txt
 No toca index.html. Lo ejecuta la tarea diaria «Ofertas diarias Precio Ridículo» después de cambiar OFERTAS.
@@ -33,6 +34,7 @@ MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto
          "diciembre"]
 TIENDAS = ["AliExpress", "Joom", "Hacoo"]
 FIN_1111 = datetime.date(2026, 11, 18)   # el 11.11 de AliExpress dura hasta el 18 de noviembre a las 23:59
+FIN_NAVIDAD = datetime.date(2027, 1, 6)  # la página de regalos se mantiene hasta Reyes (incluido)
 MENU_EXTRA = []                          # enlaces de temporada en la cabecera (los pone main)
 
 # Textos propios de cada sección (para Google y para quien llega)
@@ -321,6 +323,15 @@ html,body{overflow-x:hidden}
 .cupon .codigo code{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border:2px dashed var(--tinta);border-radius:12px;background:var(--crema);font:900 19px/1 var(--texto);letter-spacing:.06em}
 .cupon .copiar{flex:0 0 auto;min-height:46px;padding:0 14px;border-radius:12px;border:2px solid var(--tinta);background:var(--amarillo);font:800 14px/1 var(--texto);cursor:pointer}
 .cupon .sin-codigo{margin:0;font-size:14px;font-weight:700}
+/* ---------- Regalos de Navidad y Reyes ---------- */
+.cabeza-navidad{background:var(--tinta);color:var(--blanco)}
+.cabeza-navidad .migas,.cabeza-navidad .migas a{color:var(--blanco)}
+.cabeza-navidad h1 mark{background:var(--amarillo);color:var(--tinta);padding:0 .12em;border-radius:6px}
+.cabeza-navidad .actualizado{color:var(--amarillo)}
+.cabeza-navidad .saltos{padding:16px 0 0}
+.seccion-regalo{scroll-margin-top:84px;margin-top:26px}
+.seccion-regalo .titulo-seccion{margin-bottom:4px}
+.consejo-regalo{background:var(--blanco);border:var(--borde);border-radius:16px;padding:12px 16px;margin:18px 0 0;font-size:14.5px;font-weight:500;box-shadow:var(--sombra)}
 """
 
 
@@ -346,7 +357,9 @@ def main():
     ali = [o for o in ofertas if str(o.get("tienda", "")).lower() == "aliexpress"]
     campana = hoy <= FIN_1111 and bool(ali)
     cupones = leer_cupones(hoy)
-    temporada = ([("11-11/", "11.11")] if campana else []) + ([("cupones/", "Cupones")] if cupones else [])
+    navidad = hoy <= FIN_NAVIDAD
+    temporada = (([("regalos-navidad/", "Regalos")] if navidad else []) + ([("11-11/", "11.11")] if campana else [])
+                 + ([("cupones/", "Cupones")] if cupones else []))
     MENU_EXTRA[:] = temporada
     enlaces = (temporada + [(f"ofertas/{slug(c)}/", c) for c in categorias]
                + [(f"ofertas/menos-de-{t}-euros/", f"Menos de {t} €") for t in topes]
@@ -435,8 +448,59 @@ def main():
     elif (RAIZ / "cupones/index.html").exists():
         (RAIZ / "cupones/index.html").unlink()
 
+    # Regalos de Navidad y Reyes: por presupuesto y por sección (hasta el 6 de enero)
+    n_regalos = 0
+    if navidad:
+        mejor = lambda o: (-dto(o), o.get("precio") or 0, -(o.get("numero") or 0))  # noqa: E731
+        regalables = [o for o in ofertas if o.get("precio") is not None and url_segura(o.get("enlace"))]
+        presupuestos = [("menos-3", "Por menos de 3 €", "Para el amigo invisible, el calcetín o quedar bien con todos.", 0, 3),
+                        ("3-5", "De 3 a 5 €", "Detalles que parecen mucho más caros.", 3, 5),
+                        ("5-10", "De 5 a 10 €", "El regalo que nadie diría que costó tan poco.", 5, 10),
+                        ("mas-10", "Más de 10 €", "Lo más especial, sin pasar de precio ridículo.", 10, float("inf"))]
+        secciones = []
+        for ancla, titulo, sub, minimo, maximo in presupuestos:
+            lista = sorted([o for o in regalables if minimo <= o["precio"] < maximo], key=mejor)[:8]
+            if lista:
+                secciones.append((ancla, titulo, sub, lista))
+        for c in categorias:
+            lista = sorted([o for o in regalables if o.get("categoria") == c], key=mejor)[:6]
+            if lista:
+                titulos = {"Moda": "Regalos de moda", "Gadgets": "Gadgets para regalar", "Casa": "Regalos para casa"}
+                secciones.append((slug(c), titulos.get(c, f"Regalos: {c.lower()}"), "", lista))
+        n_regalos = len({o.get("numero") for *_, lista in secciones for o in lista})
+        saltos = ('<nav class="enlaces-cat saltos" aria-label="Ir a">'
+                  + "".join(f'<a href="#{a}">{E(t)}</a>' for a, t, _, _ in secciones) + "</nav>") if secciones else ""
+        cabeza = ('<p class="migas"><a href="/">Inicio</a> › Regalos de Navidad</p>'
+                  '<h1>Regalos de Navidad y Reyes a <mark>precio ridículo</mark></h1>'
+                  '<p>Ideas para el amigo invisible, Nochebuena y Reyes sacadas de los hallazgos de estos días, ordenadas '
+                  'por lo que quieres gastar. Ridi te pone primero las más rebajadas.</p>'
+                  + actualizado.format(n=cuantos(n_regalos)) + saltos)
+        consejo = ('<p class="consejo-regalo"><strong>Pide con margen.</strong> Muchos envíos salen de China y pueden tardar '
+                   'semanas: mira en la tienda la fecha de entrega antes de pagar, sobre todo si es para Reyes (6 de enero). '
+                   'Los precios de AliExpress salen aquí pasados de dólares a euros (≈); el final lo ves en la tienda.</p>')
+        cuerpo = consejo + "".join(
+            f'<section class="seccion-regalo" id="{a}"><div class="titulo-seccion"><h2>{E(t)}</h2>'
+            + (f"<p>{E(sub)}</p>" if sub else "") + "</div>" + rejilla(lista, iconos, categorias, "") + "</section>"
+            for a, t, sub, lista in secciones)
+        if not secciones:
+            cuerpo = consejo + rejilla([], iconos, categorias, "Hoy no hay regalos a la vista.")
+        escribir("regalos-navidad/", pagina(index, "regalos-navidad/",
+                                            "Regalos de Navidad y Reyes baratos por presupuesto · Precio Ridículo",
+                                            "Regalos de Navidad, Reyes y amigo invisible por menos de 3 €, de 5 € o de 10 €, "
+                                            "elegidos cada día en Precio Ridículo.", cabeza, cuerpo + TEXTO_RIDI,
+                                            "regalos-navidad/", enlaces)
+                 .replace('<div class="cabeza-cat">', '<div class="cabeza-cat cabeza-navidad">', 1))
+    elif (RAIZ / "regalos-navidad/index.html").exists():
+        cabeza = ('<p class="migas"><a href="/">Inicio</a> › Regalos de Navidad</p><h1>Los regalos de Navidad ya pasaron</h1>'
+                  '<p>Ridi sigue buscando hallazgos cada mañana.</p>')
+        (RAIZ / "regalos-navidad/index.html").write_text(
+            pagina(index, "regalos-navidad/", "Regalos de Navidad · Precio Ridículo",
+                   "Mira los hallazgos de hoy en Precio Ridículo.", cabeza,
+                   rejilla([], iconos, categorias, "La temporada de regalos ha terminado."), noindex=True), encoding="utf-8")
+
     # Índice de secciones
-    numeros = ([sum(1 for o in ali) if r == "11-11/" else len(cupones) for r, _ in temporada]
+    numeros = ([n_regalos if r == "regalos-navidad/" else sum(1 for o in ali) if r == "11-11/" else len(cupones)
+                for r, _ in temporada]
                + [sum(o.get("categoria") == c for o in ofertas) for c in categorias]
                + [sum((o.get("precio") or 1e9) < t for o in ofertas) for t in topes]
                + [sum(str(o.get("tienda", "")).lower() == t.lower() for o in ofertas) for t in tiendas])
