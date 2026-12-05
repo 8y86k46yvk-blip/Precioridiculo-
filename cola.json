@@ -1,36 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-11-27-pr-gastos-envio",
-   "fecha": "2026-11-27",
-   "hora": "13:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-27-pr-gastos-envio.mp4",
-   "titulo": "¿Barato en la foto y caro al pagar?",
-   "texto": "En Black Friday, un precio bonito a veces esconde los gastos de envío. Antes de pagar, mira el total en la cesta con el envío incluido, y si el envío cuesta más que lo que compras, piénsatelo dos veces."
-  },
-  {
-   "id": "2026-11-27-pr-cerdito-vater",
-   "fecha": "2026-11-27",
-   "hora": "16:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-27-pr-cerdito-vater.mp4",
-   "titulo": "Menos de tres euros. En serio.",
-   "texto": "Figurita divertida de un cerdito rosa sentado en el váter para decorar la casa, la oficina o el coche. Un regalo de broma para un amigo.",
-   "numeros": [
-    419
-   ]
-  },
-  {
-   "id": "2026-11-27-pr-etiqueta-maleta",
-   "fecha": "2026-11-27",
-   "hora": "19:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-27-pr-etiqueta-maleta.mp4",
-   "titulo": "¿Cuánto crees que cuesta esto?",
-   "texto": "Etiqueta de polipiel con hebilla ajustable y tarjeta para el nombre y la dirección. Para reconocer la maleta en el aeropuerto.",
-   "numeros": [
-    408
-   ]
-  },
-  {
    "id": "2026-11-28-pr-tres-fases-paquete",
    "fecha": "2026-11-28",
    "hora": "13:00",
@@ -240,6 +210,38 @@
    "texto": "Exprimidor de mano para limones y otros cítricos, pequeño y fácil de guardar en el cajón.",
    "numeros": [
     602
+   ]
+  },
+  {
+   "id": "2026-12-05-pr-funda-modelo",
+   "fecha": "2026-12-05",
+   "hora": "13:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-05-pr-funda-modelo.mp4",
+   "titulo": "¿Tú compras fundas sin mirar el modelo exacto?",
+   "texto": "Un modelo «parecido» no es el tuyo: la cámara puede no cuadrar. Mira el modelo en los ajustes del móvil y búscalo tal cual en la ficha antes de pagar."
+  },
+  {
+   "id": "2026-12-05-pr-caja-menos5",
+   "fecha": "2026-12-05",
+   "hora": "16:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-05-pr-caja-menos5.mp4",
+   "titulo": "¿Te atreves? Tres cosas y ninguna llega a cinco euros",
+   "texto": "Pendientes de aro en C con circonitas, tres correas de colores para la maleta y un corazón de cuarzo rosa con alas de ángel: las tres, por menos de cinco euros cada una.",
+   "numeros": [
+    649,
+    625,
+    626
+   ]
+  },
+  {
+   "id": "2026-12-05-pr-pulseras-flores",
+   "fecha": "2026-12-05",
+   "hora": "19:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-05-pr-pulseras-flores.mp4",
+   "titulo": "¿Cinco pulseras doradas por menos de diez euros?",
+   "texto": "Juego de cinco pulseras de cadena doradas con flores de strass, para llevar juntas o por separado.",
+   "numeros": [
+    623
    ]
   }
  ]
