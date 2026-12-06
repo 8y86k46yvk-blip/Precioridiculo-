@@ -1,38 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-11-28-pr-tres-fases-paquete",
-   "fecha": "2026-11-28",
-   "hora": "13:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-28-pr-tres-fases-paquete.mp4",
-   "titulo": "¿Recuerdas todo lo que pediste en Black Friday?",
-   "texto": "Esperar un paquete tiene tres fases: ilusión, olvido y sorpresa. Truco: apunta en una nota del móvil qué has pedido y en qué tienda; así, cuando llegue, sabes qué esperar y si falta algo."
-  },
-  {
-   "id": "2026-11-28-pr-top3-menos5",
-   "fecha": "2026-11-28",
-   "hora": "16:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-28-pr-top3-menos5.mp4",
-   "titulo": "¿Cuánto crees que cuestan estas tres cosas?",
-   "texto": "Tres cosas por menos de cinco euros: una funda para el pasaporte con estrellas brillantes, una bufanda con capucha de punto para el invierno y la gallina de goma que chilla para el perro.",
-   "numeros": [
-    436,
-    446,
-    429
-   ]
-  },
-  {
-   "id": "2026-11-28-pr-cama-gato-osito",
-   "fecha": "2026-11-28",
-   "hora": "19:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-28-pr-cama-gato-osito.mp4",
-   "titulo": "¿Tu gato también pasa frío en invierno?",
-   "texto": "Cama tipo cueva de forro polar grueso con forma de osito, para que el gato o un cachorro pequeño duerma calentito en invierno.",
-   "numeros": [
-    447
-   ]
-  },
-  {
    "id": "2026-11-29-pr-regla-24-horas",
    "fecha": "2026-11-29",
    "hora": "13:00",
@@ -242,6 +210,36 @@
    "texto": "Juego de cinco pulseras de cadena doradas con flores de strass, para llevar juntas o por separado.",
    "numeros": [
     623
+   ]
+  },
+  {
+   "id": "2026-12-06-pr-cargador-ce",
+   "fecha": "2026-12-06",
+   "hora": "13:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-06-pr-cargador-ce.mp4",
+   "titulo": "¿Tú miras si tu cargador lleva el sello CE?",
+   "texto": "Los aparatos eléctricos que se venden en la Unión Europea deben llevar el marcado CE: míralo en el cargador o en su caja. Mira también quién lo fabrica o lo importa, y compra siempre en sitios de confianza."
+  },
+  {
+   "id": "2026-12-06-pr-hamaca-pies-avion",
+   "fecha": "2026-12-06",
+   "hora": "16:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-06-pr-hamaca-pies-avion.mp4",
+   "titulo": "¿Hamaca para los pies por menos de cincuenta euros?",
+   "texto": "Reposapiés de avión tipo hamaca con correa ajustable: apoyas los pies durante el vuelo y viajas más cómodo.",
+   "numeros": [
+    676
+   ]
+  },
+  {
+   "id": "2026-12-06-pr-atril-acrilico",
+   "fecha": "2026-12-06",
+   "hora": "19:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-06-pr-atril-acrilico.mp4",
+   "titulo": "¿Eres de los que lucen libros en la estantería?",
+   "texto": "Atril de acrílico transparente para lucir un libro, un cuadro o un álbum encima de la mesa o en una estantería.",
+   "numeros": [
+    663
    ]
   }
  ]
