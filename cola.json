@@ -1,36 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-11-29-pr-regla-24-horas",
-   "fecha": "2026-11-29",
-   "hora": "13:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-29-pr-regla-24-horas.mp4",
-   "titulo": "¿Tú también compras en cuanto ves una oferta?",
-   "texto": "Prueba la regla de las 24 horas: déjalo en el carrito y espera un día. Si mañana aún lo quieres y te cabe en el presupuesto, adelante; si ya ni te acuerdas, te acabas de ahorrar un dinero."
-  },
-  {
-   "id": "2026-11-29-pr-soporte-giratorio",
-   "fecha": "2026-11-29",
-   "hora": "16:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-29-pr-soporte-giratorio.mp4",
-   "titulo": "¿Dónde pones el móvil cuando vas en bici?",
-   "texto": "Soporte giratorio para pantallas de 5 a 13 pulgadas que se sujeta al manillar de la bici, a un trípode o a un pie de micro.",
-   "numeros": [
-    457
-   ]
-  },
-  {
-   "id": "2026-11-29-pr-almohada-cervical",
-   "fecha": "2026-11-29",
-   "hora": "19:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-29-pr-almohada-cervical.mp4",
-   "titulo": "¿Pagarías más de 3 € por esta almohada?",
-   "texto": "Almohada en forma de U, rellena de algodón PP, para apoyar el cuello en los viajes en coche o en avión y en la siesta de la oficina.",
-   "numeros": [
-    450
-   ]
-  },
-  {
    "id": "2026-11-30-pr-enlaces-mensaje",
    "fecha": "2026-11-30",
    "hora": "13:00",
@@ -240,6 +210,36 @@
    "texto": "Atril de acrílico transparente para lucir un libro, un cuadro o un álbum encima de la mesa o en una estantería.",
    "numeros": [
     663
+   ]
+  },
+  {
+   "id": "2026-12-07-pr-cosmetica-ingredientes",
+   "fecha": "2026-12-07",
+   "hora": "13:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-07-pr-cosmetica-ingredientes.mp4",
+   "titulo": "¿Te llegó un maquillaje sin lista de ingredientes?",
+   "texto": "En la Unión Europea, la etiqueta de un cosmético tiene que llevar la lista de ingredientes y la empresa responsable. Si no lo pone, a tu cara no va."
+  },
+  {
+   "id": "2026-12-07-pr-camiseta-navidad",
+   "fecha": "2026-12-07",
+   "hora": "16:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-07-pr-camiseta-navidad.mp4",
+   "titulo": "¿Te atreves a ir así a la cena de Navidad?",
+   "texto": "Camiseta navideña con Papá Noel y muñeco de nieve en 3D, fina y de manga corta, con tallas de adulto y de niño.",
+   "numeros": [
+    705
+   ]
+  },
+  {
+   "id": "2026-12-07-pr-taza-temperatura",
+   "fecha": "2026-12-07",
+   "hora": "19:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-07-pr-taza-temperatura.mp4",
+   "titulo": "¿Taza con termómetro por menos de treinta euros?",
+   "texto": "Taza térmica de acero inoxidable con una pantalla que te dice la temperatura de la bebida. Buena idea para regalar.",
+   "numeros": [
+    701
    ]
   }
  ]
