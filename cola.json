@@ -1,36 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-11-30-pr-enlaces-mensaje",
-   "fecha": "2026-11-30",
-   "hora": "13:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-30-pr-enlaces-mensaje.mp4",
-   "titulo": "¿Tú abres las ofertas que te llegan por mensaje?",
-   "texto": "En estas fechas llegan muchos chollos falsos por SMS y por chat. Por muy bueno que parezca, no pinches el enlace: entra tú en la app oficial o en la web de la tienda y busca la oferta allí. Si no está, desconfía."
-  },
-  {
-   "id": "2026-11-30-pr-pegatinas-navidad",
-   "fecha": "2026-11-30",
-   "hora": "16:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-30-pr-pegatinas-navidad.mp4",
-   "titulo": "¿Pagarías más de 1 € por 50 pegatinas?",
-   "texto": "50 pegatinas con dibujos de Navidad para decorar tarjetas, libretas, el móvil o el portátil.",
-   "numeros": [
-    498
-   ]
-  },
-  {
-   "id": "2026-11-30-pr-figuritas-brillan",
-   "fecha": "2026-11-30",
-   "hora": "19:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-11-30-pr-figuritas-brillan.mp4",
-   "titulo": "¿A que no adivinas qué hacen de noche?",
-   "texto": "10 animalitos de resina en miniatura que brillan en la oscuridad, para decorar el escritorio o una estantería.",
-   "numeros": [
-    501
-   ]
-  },
-  {
    "id": "2026-12-01-pr-juguetes-etiqueta",
    "fecha": "2026-12-01",
    "hora": "13:00",
@@ -240,6 +210,36 @@
    "texto": "Taza térmica de acero inoxidable con una pantalla que te dice la temperatura de la bebida. Buena idea para regalar.",
    "numeros": [
     701
+   ]
+  },
+  {
+   "id": "2026-12-08-pr-navidad-parece-cara",
+   "fecha": "2026-12-08",
+   "hora": "13:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-08-pr-navidad-parece-cara.mp4",
+   "titulo": "¿Quieres que tu árbol parezca caro sin gastar casi nada?",
+   "texto": "Truco 1: elige solo dos colores, por ejemplo dorado y blanco; todo a juego parece más caro. Truco 2: suma piñas, ramas secas y luces de color cálido."
+  },
+  {
+   "id": "2026-12-08-pr-anillos-espiral",
+   "fecha": "2026-12-08",
+   "hora": "16:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-08-pr-anillos-espiral.mp4",
+   "titulo": "¿Seis anillos por menos de quince euros?",
+   "texto": "Seis anillos abiertos plateados de espiral y estrella, de estilo punk, para combinar en varios dedos. Don Carísimo no se lo cree.",
+   "numeros": [
+    717
+   ]
+  },
+  {
+   "id": "2026-12-08-pr-soporte-metal",
+   "fecha": "2026-12-08",
+   "hora": "19:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-08-pr-soporte-metal.mp4",
+   "titulo": "¿Soporte de metal por céntimos: timo o chollo?",
+   "texto": "Soporte de metal plegable y regulable para dejar el móvil o la tablet de pie en la mesa. Hay dos tamaños.",
+   "numeros": [
+    737
    ]
   }
  ]
