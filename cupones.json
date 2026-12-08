@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-07",
- "total_feed": 42,
+ "fecha": "2026-12-08",
+ "total_feed": 193,
  "cupones": [
   {
    "id": "785883",
@@ -40,6 +40,84 @@
    "enlace": "https://rzekl.com/g/w3olfft0aw994f380ebb16525dc3e8/?i=3&subid=web",
    "condiciones": "",
    "original": "3 Artículos por 5,99€. Sólo disponible en la APP de AliExpress."
+  },
+  {
+   "id": "972577",
+   "tienda": "AliExpress",
+   "titulo": "2 € de descuento en pedidos desde 18 €",
+   "codigo": "ESCS02",
+   "descuento": "2 €",
+   "minimo": 18.0,
+   "desde": "2026-12-07",
+   "hasta": "2026-12-13",
+   "enlace": "https://rzekl.com/g/omk093i4va994f380ebb16525dc3e8/?i=3&subid=web",
+   "condiciones": "",
+   "original": "ES Christmas Sale Code ESCS02 - €2 de descuento en compras mínimas de €18"
+  },
+  {
+   "id": "972578",
+   "tienda": "AliExpress",
+   "titulo": "4 € de descuento en pedidos desde 39 €",
+   "codigo": "ESCS04",
+   "descuento": "4 €",
+   "minimo": 39.0,
+   "desde": "2026-12-07",
+   "hasta": "2026-12-13",
+   "enlace": "https://rzekl.com/g/4qpewgqsvl994f380ebb16525dc3e8/?i=3&subid=web",
+   "condiciones": "",
+   "original": "ES Christmas Sale Code ESCS04 - €4 de descuento en compras mínimas de €39"
+  },
+  {
+   "id": "972579",
+   "tienda": "AliExpress",
+   "titulo": "9 € de descuento en pedidos desde 80 €",
+   "codigo": "ESCS09",
+   "descuento": "9 €",
+   "minimo": 80.0,
+   "desde": "2026-12-07",
+   "hasta": "2026-12-13",
+   "enlace": "https://rzekl.com/g/xj282lpyy4994f380ebb16525dc3e8/?i=3&subid=web",
+   "condiciones": "",
+   "original": "ES Christmas Sale Code ESCS09 - €9 de descuento en compras mínimas de €80"
+  },
+  {
+   "id": "972580",
+   "tienda": "AliExpress",
+   "titulo": "14 € de descuento en pedidos desde 130 €",
+   "codigo": "ESCS14",
+   "descuento": "14 €",
+   "minimo": 130.0,
+   "desde": "2026-12-07",
+   "hasta": "2026-12-13",
+   "enlace": "https://rzekl.com/g/ovu2voo4k7994f380ebb16525dc3e8/?i=3&subid=web",
+   "condiciones": "",
+   "original": "ES Christmas Sale Code ESCS14 - €14 de descuento en compras mínimas de €130"
+  },
+  {
+   "id": "972582",
+   "tienda": "AliExpress",
+   "titulo": "28 € de descuento en pedidos desde 225 €",
+   "codigo": "ESCS28",
+   "descuento": "28 €",
+   "minimo": 225.0,
+   "desde": "2026-12-07",
+   "hasta": "2026-12-13",
+   "enlace": "https://rzekl.com/g/cg2aj4fg7r994f380ebb16525dc3e8/?i=3&subid=web",
+   "condiciones": "",
+   "original": "ES Christmas Sale Code ESCS28 - €28 de descuento en compras mínimas de €225"
+  },
+  {
+   "id": "972583",
+   "tienda": "AliExpress",
+   "titulo": "50 € de descuento en pedidos desde 460 €",
+   "codigo": "ESCS50",
+   "descuento": "50 €",
+   "minimo": 460.0,
+   "desde": "2026-12-07",
+   "hasta": "2026-12-13",
+   "enlace": "https://rzekl.com/g/9tek0ud39u994f380ebb16525dc3e8/?i=3&subid=web",
+   "condiciones": "",
+   "original": "ES Christmas Sale Code ESCS50 - €50 de descuento en compras mínimas de €460"
   }
  ]
 }
