@@ -1,36 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-12-01-pr-juguetes-etiqueta",
-   "fecha": "2026-12-01",
-   "hora": "13:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-01-pr-juguetes-etiqueta.mp4",
-   "titulo": "¿Tú compras juguetes sin mirar la etiqueta?",
-   "texto": "Barato vale, pero tiene que ser seguro. Busca el marcado CE en el juguete o en la caja, y mira la edad recomendada y las advertencias, sobre todo si es para menores de tres años."
-  },
-  {
-   "id": "2026-12-01-pr-toallas-paraguas",
-   "fecha": "2026-12-01",
-   "hora": "16:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-01-pr-toallas-paraguas.mp4",
-   "titulo": "¿A que no adivinas qué son estos paraguas?",
-   "texto": "Son 2 toallas de mano con forma de paraguas cerrado, para colgar en la cocina o el baño. Absorbentes y muy curiosas.",
-   "numeros": [
-    512
-   ]
-  },
-  {
-   "id": "2026-12-01-pr-funda-pasaporte",
-   "fecha": "2026-12-01",
-   "hora": "19:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-01-pr-funda-pasaporte.mp4",
-   "titulo": "¿Pagarías dos euros por proteger tu pasaporte?",
-   "texto": "Funda de polipiel con bordado para proteger el pasaporte, con hueco para tarjetas. Para llevarlo todo junto en los viajes.",
-   "numeros": [
-    519
-   ]
-  },
-  {
    "id": "2026-12-02-pr-regalos-semanas",
    "fecha": "2026-12-02",
    "hora": "13:00",
@@ -240,6 +210,36 @@
    "texto": "Soporte de metal plegable y regulable para dejar el móvil o la tablet de pie en la mesa. Hay dos tamaños.",
    "numeros": [
     737
+   ]
+  },
+  {
+   "id": "2026-12-09-pr-foto-perfecta",
+   "fecha": "2026-12-09",
+   "hora": "13:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-09-pr-foto-perfecta.mp4",
+   "titulo": "¿Tú también compras solo por la foto de la tienda?",
+   "texto": "Una foto de revista no te dice cómo llega el producto. Antes de pagar, mira las fotos y los vídeos de los clientes; si no hay ninguno, desconfía."
+  },
+  {
+   "id": "2026-12-09-pr-camiseta-chihuahua",
+   "fecha": "2026-12-09",
+   "hora": "16:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-09-pr-camiseta-chihuahua.mp4",
+   "titulo": "¿Cuánto crees que cuesta esta camiseta con chihuahua?",
+   "texto": "Camiseta de manga corta, ligera y transpirable, con un chihuahua impreso en 3D, para hombre o mujer. Última hora en Noticias Ridículas.",
+   "numeros": [
+    764
+   ]
+  },
+  {
+   "id": "2026-12-09-pr-elevador-pantalla",
+   "fecha": "2026-12-09",
+   "hora": "19:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-09-pr-elevador-pantalla.mp4",
+   "titulo": "¿Elevador para la pantalla por menos de cuarenta euros?",
+   "texto": "Elevador de madera con patas de metal para subir el monitor o el portátil y ganar sitio debajo en el escritorio. Don Carísimo no se lo cree.",
+   "numeros": [
+    742
    ]
   }
  ]
