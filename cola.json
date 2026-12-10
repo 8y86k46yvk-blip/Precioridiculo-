@@ -1,36 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-12-02-pr-regalos-semanas",
-   "fecha": "2026-12-02",
-   "hora": "13:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-02-pr-regalos-semanas.mp4",
-   "titulo": "¿Tú también compras todos los regalos de golpe?",
-   "texto": "Haz la lista de Navidad ya y reparte las compras en varias semanas: un par de regalos cada semana y un tope para cada persona. Tu yo de enero te lo agradecerá."
-  },
-  {
-   "id": "2026-12-02-pr-anillo-flor",
-   "fecha": "2026-12-02",
-   "hora": "16:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-02-pr-anillo-flor.mp4",
-   "titulo": "¿Pagarías más de tres euros por este anillo?",
-   "texto": "Anillo abierto y ajustable con una flor grande de resina, de estilo bohemio. Hay seis colores para elegir.",
-   "numeros": [
-    550
-   ]
-  },
-  {
-   "id": "2026-12-02-pr-cojin-asiento",
-   "fecha": "2026-12-02",
-   "hora": "19:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-02-pr-cojin-asiento.mp4",
-   "titulo": "Si pasas horas en la silla, ¿conoces esto?",
-   "texto": "Cojín antideslizante de espuma con memoria de 3 cm de grosor, para la silla de la oficina o el asiento del coche.",
-   "numeros": [
-    545
-   ]
-  },
-  {
    "id": "2026-12-03-pr-pagar-fuera-app",
    "fecha": "2026-12-03",
    "hora": "13:00",
@@ -241,6 +211,14 @@
    "numeros": [
     742
    ]
+  },
+  {
+   "id": "2026-12-10-pr-devolver-regalo",
+   "fecha": "2026-12-10",
+   "hora": "13:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-10-pr-devolver-regalo.mp4",
+   "titulo": "¿Miras si se puede devolver antes de pagar un regalo?",
+   "texto": "Antes de pagar, mira en la ficha el plazo para devolverlo y quién paga el envío de vuelta. Si toca devolverlo, pídelo desde el pedido, dentro de la app, y guarda el embalaje y unas fotos."
   }
  ]
 }
