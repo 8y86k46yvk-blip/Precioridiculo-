@@ -1,36 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-12-03-pr-pagar-fuera-app",
-   "fecha": "2026-12-03",
-   "hora": "13:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-03-pr-pagar-fuera-app.mp4",
-   "titulo": "¿Tú también pagarías fuera de la app?",
-   "texto": "Si un vendedor te pide una transferencia o te escribe por otro lado, desconfía: fuera de la app nadie te asegura que llegue el pedido ni que te devuelvan el dinero. Paga siempre dentro de la app."
-  },
-  {
-   "id": "2026-12-03-pr-soporte-gafas-cara",
-   "fecha": "2026-12-03",
-   "hora": "16:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-03-pr-soporte-gafas-cara.mp4",
-   "titulo": "¿Adivinas para qué sirve una cara de perfil?",
-   "texto": "Soporte impreso en 3D con la silueta de una cara de perfil para dejar las gafas en el escritorio o la mesilla. Práctico y decorativo.",
-   "numeros": [
-    569
-   ]
-  },
-  {
-   "id": "2026-12-03-pr-lapices-tactiles",
-   "fecha": "2026-12-03",
-   "hora": "19:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-03-pr-lapices-tactiles.mp4",
-   "titulo": "¿Pagarías un euro por tres lápices táctiles?",
-   "texto": "Tres punteros capacitivos para tocar la pantalla del móvil o de la tablet con más precisión, para dibujar, escribir o jugar.",
-   "numeros": [
-    586
-   ]
-  },
-  {
    "id": "2026-12-04-pr-amigo-invisible",
    "fecha": "2026-12-04",
    "hora": "13:00",
@@ -240,6 +210,36 @@
    "texto": "Huevo de dragón impreso en 3D con un dragón articulado dentro, para decorar el escritorio, una estantería o la habitación. En ¿Timo o chollo?, Monedita duda… y acaba votando chollo.",
    "numeros": [
     794
+   ]
+  },
+  {
+   "id": "2026-12-11-pr-pack-unidad",
+   "fecha": "2026-12-11",
+   "hora": "13:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-11-pr-pack-unidad.mp4",
+   "titulo": "¿Pillaste el pack de diez pensando que ahorrabas?",
+   "texto": "Un pack no siempre sale más barato: a veces cada unidad cuesta más que comprarla suelta. Divide el precio del pack entre las unidades, compáralo con el precio suelto y compra solo lo que vas a usar."
+  },
+  {
+   "id": "2026-12-11-pr-enhebrador-cordon",
+   "fecha": "2026-12-11",
+   "hora": "16:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-11-pr-enhebrador-cordon.mp4",
+   "titulo": "¿Te atreves a rescatar el cordón de tu sudadera?",
+   "texto": "Enhebrador flexible: un muelle con pinza para volver a meter el cordón de una sudadera, un pantalón o una goma elástica cuando se sale. En Noticias Ridículas, Monedita lo cuenta en directo.",
+   "numeros": [
+    797
+   ]
+  },
+  {
+   "id": "2026-12-11-pr-collares-dorados",
+   "fecha": "2026-12-11",
+   "hora": "19:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-11-pr-collares-dorados.mp4",
+   "titulo": "¿Tres collares dorados por menos de treinta euros?",
+   "texto": "Set de 3 collares ajustables de acero con baño de oro y colgantes geométricos, para llevar juntos o por separado. Don Carísimo no se lo cree.",
+   "numeros": [
+    810
    ]
   }
  ]
