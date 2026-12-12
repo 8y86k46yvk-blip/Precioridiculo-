@@ -1,36 +1,6 @@
 {
  "piezas": [
   {
-   "id": "2026-12-04-pr-amigo-invisible",
-   "fecha": "2026-12-04",
-   "hora": "13:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-04-pr-amigo-invisible.mp4",
-   "titulo": "¿Tú ya tienes el regalo del amigo invisible?",
-   "texto": "Con cinco euros se puede quedar bien: mejor algo útil o gracioso, como unos calcetines divertidos o una taza bonita, que algo grande y sin gracia. Mira las medidas y las fotos de los clientes, y pídelo con tiempo, que el envío tarda."
-  },
-  {
-   "id": "2026-12-04-pr-pendientes-cadena",
-   "fecha": "2026-12-04",
-   "hora": "16:30",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-04-pr-pendientes-cadena.mp4",
-   "titulo": "¿Pendientes de cadena por menos de tres euros?",
-   "texto": "Pendientes largos de aleación con cadena gruesa y aros entrelazados, de estilo punk y vintage.",
-   "numeros": [
-    616
-   ]
-  },
-  {
-   "id": "2026-12-04-pr-exprimidor-limon",
-   "fecha": "2026-12-04",
-   "hora": "19:00",
-   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-04-pr-exprimidor-limon.mp4",
-   "titulo": "¿Aciertas? Exprimidor por menos de un euro: ¿timo o chollo?",
-   "texto": "Exprimidor de mano para limones y otros cítricos, pequeño y fácil de guardar en el cajón.",
-   "numeros": [
-    602
-   ]
-  },
-  {
    "id": "2026-12-05-pr-funda-modelo",
    "fecha": "2026-12-05",
    "hora": "13:00",
@@ -240,6 +210,38 @@
    "texto": "Set de 3 collares ajustables de acero con baño de oro y colgantes geométricos, para llevar juntos o por separado. Don Carísimo no se lo cree.",
    "numeros": [
     810
+   ]
+  },
+  {
+   "id": "2026-12-12-pr-regalo-profe",
+   "fecha": "2026-12-12",
+   "hora": "13:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-12-pr-regalo-profe.mp4",
+   "titulo": "¿Le haces un detalle a la profe por Navidad?",
+   "texto": "Algo pequeño y útil, como una taza o una planta, con una nota escrita a mano. Si se apuntan más familias, regalo de grupo y sale a poco por cabeza. Y pídelo con tiempo, que el envío tarda."
+  },
+  {
+   "id": "2026-12-12-pr-caja-menos5",
+   "fecha": "2026-12-12",
+   "hora": "16:30",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-12-pr-caja-menos5.mp4",
+   "titulo": "¿Pagarías cinco euros por cada una?",
+   "texto": "Cincuenta pegatinas navideñas resistentes al agua, una camiseta deportiva de secado rápido y un vinilo esmerilado para la ventana: las tres, por menos de cinco euros cada una, en La caja ridícula.",
+   "numeros": [
+    854,
+    843,
+    853
+   ]
+  },
+  {
+   "id": "2026-12-12-pr-toalla-microfibra",
+   "fecha": "2026-12-12",
+   "hora": "19:00",
+   "url": "https://shorts.todo-picks-academy.pages.dev/precioridiculo/shorts/2026-12-12-pr-toalla-microfibra.mp4",
+   "titulo": "¿Aciertas? Toalla por unos tres euros: ¿timo o chollo?",
+   "texto": "Toalla de microfibra ligera y muy absorbente que seca rápido, para el gimnasio, la piscina o la playa. En ¿Timo o chollo?, Monedita vota timo… y falla.",
+   "numeros": [
+    838
    ]
   }
  ]
